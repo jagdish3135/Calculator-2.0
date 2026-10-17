@@ -1,6 +1,6 @@
 # Token usage: calculator
 
-Run: 2026-10-17T22:20:00+05:30 to 2026-10-17T23:35:00+05:30 · 3 agent runs · **0 tokens** · - of agent time
+Run: 2026-10-17T22:20:00+05:30 to 2026-10-18T00:00:00+05:30 · 3 agent runs · **0 tokens** · - of agent time
 
 ![Tokens by agent](tokens.svg)
 

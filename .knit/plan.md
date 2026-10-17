@@ -35,7 +35,7 @@ Vite + TypeScript (strict), no framework, no runtime dependencies. Static `dist/
 - [x] 5. Reactive number background with pause button (US-1)
 - [x] 6. History tape with storage (US-4)
 - [x] 7. E2E core flow and axe; review pass; quality card (all)
-- [ ] 8. README, then go live on Vercel after approval
+- [x] 8. README, then go live on Vercel after approval
 
 ## Decisions
 - User (2026-10-17): scope = the five features. The background must be unique and noticeable, so glyphs react: a key press floats its digit up, and `=` sends a ripple of numbers.

@@ -24,3 +24,6 @@
 {"ts":"2026-10-17T23:45:00+05:30","type":"gate","agent":"user","phase":"ship","msg":"Gate 3 approved: push to public repo and deploy on Vercel"}
 {"ts":"2026-10-17T23:45:30+05:30","type":"commit","agent":"devops","phase":"ship","msg":"Pushed main to jagdish3135/Calculator-2.0 (old files replaced)"}
 {"ts":"2026-10-17T23:47:00+05:30","type":"note","agent":"devops","phase":"ship","msg":"Vercel connector 403 on scope jagdish3135s-projects; CLI logged out; waiting for the user to reconnect the connector"}
+{"ts":"2026-10-17T23:58:00+05:30","type":"decision","agent":"devops","phase":"ship","msg":"Live: https://calculator-2-umber.vercel.app (Vercel CLI production deploy; git auto-deploy not connected yet)"}
+{"ts":"2026-10-17T23:59:00+05:30","type":"test","agent":"tester","phase":"ship","counts":{"passed":1,"failed":0},"msg":"Smoke test: headers incl. CSP and HSTS, 9x8=72, background and badge render, no console errors"}
+{"ts":"2026-10-18T00:00:00+05:30","type":"commit","agent":"manager","phase":"ship","msg":"README live URL; .gitignore for .vercel and .env"}

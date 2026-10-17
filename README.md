@@ -5,7 +5,7 @@
 An animated calculator with a living number background. Digits and math symbols rise behind the glass panel in three
 depth layers. Every key you press releases its digit into the background, and every result sends a ripple of numbers.
 
-**Live:** not deployed yet (Vercel).
+**Live:** https://calculator-2-umber.vercel.app
 
 ## Features
 - **Reactive number background:** pauses when the tab is hidden, has a Motion button to pause it, and stays still when your system asks for reduced motion.
