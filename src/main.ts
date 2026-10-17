@@ -75,8 +75,8 @@ function input(key: Key, source?: Element) {
   const btn = source ?? keys.querySelector(`[data-key="${key}"]`);
   if (btn) {
     const [x, y] = center(btn);
-    const glyph = btn.querySelector('[aria-hidden="true"]')?.textContent ?? btn.textContent ?? '';
-    if (glyph.trim()) bg.burst(glyph.trim().slice(0, 2), x, y);
+    const glyph = key === 'back' ? '⌫' : (btn.querySelector('span[aria-hidden="true"], .lbl') ?? btn).textContent ?? '';
+    if (glyph.trim()) bg.burst(glyph.trim(), x, y);
   }
   if (state.phase === 'result' && state !== prev) {
     renderHistory(history.add({ e: state.expr, r: state.entry }), true);

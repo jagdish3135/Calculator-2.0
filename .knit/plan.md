@@ -34,7 +34,7 @@ Vite + TypeScript (strict), no framework, no runtime dependencies. Static `dist/
 - [x] 4. Keypad, keyboard, display animations and announcer (US-2, US-3)
 - [x] 5. Reactive number background with pause button (US-1)
 - [x] 6. History tape with storage (US-4)
-- [ ] 7. E2E core flow and axe; review pass; quality card (all)
+- [x] 7. E2E core flow and axe; review pass; quality card (all)
 - [ ] 8. README, then go live on Vercel after approval
 
 ## Decisions
