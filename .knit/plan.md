@@ -30,10 +30,10 @@ Vite + TypeScript (strict), no framework, no runtime dependencies. Static `dist/
 ## Tasks
 - [x] 1. Scaffold Vite + TS, Vitest, Playwright, vercel.json headers, .gitignore (all)
 - [x] 2. Engine and unit tests (US-0)
-- [ ] 3. Markup, styles, light/dark toggle with theme.js, Built with Knit badge (US-5, US-6)
-- [ ] 4. Keypad, keyboard, display animations and announcer (US-2, US-3)
-- [ ] 5. Reactive number background with pause button (US-1)
-- [ ] 6. History tape with storage (US-4)
+- [x] 3. Markup, styles, light/dark toggle with theme.js, Built with Knit badge (US-5, US-6)
+- [x] 4. Keypad, keyboard, display animations and announcer (US-2, US-3)
+- [x] 5. Reactive number background with pause button (US-1)
+- [x] 6. History tape with storage (US-4)
 - [ ] 7. E2E core flow and axe; review pass; quality card (all)
 - [ ] 8. README, then go live on Vercel after approval
 
@@ -47,4 +47,4 @@ Vite + TypeScript (strict), no framework, no runtime dependencies. Static `dist/
   - keep focus when the history redraws;
   - background pause button.
 - Deferred: repeat `=`, copy, paste, haptics, deleting a single history entry, offline.
-- Risk: the badge snippet has an inline `<style>`, so the CSP allows that one block by sha256 hash, not `unsafe-inline`.
+- Badge CSS moved verbatim from the snippet's inline <style> into src/badge.css, so the CSP stays strict (style-src 'self').
