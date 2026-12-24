@@ -9,3 +9,6 @@ blob-report/
 
 .vercel
 .env*
+
+# graphify: local code knowledge graph (rebuilt by git hooks)
+graphify-out/
